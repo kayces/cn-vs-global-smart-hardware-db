@@ -140,4 +140,4 @@ Open structured dataset mapping **79 Chinese flagship smart-hardware models** to
 
 ## License
 
-MIT License. Last synced: `2026-12-21`.
+MIT License. Last synced: `2026-12-22`.
