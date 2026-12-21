@@ -1,6 +1,6 @@
 # Chinese-Domestic vs. Global Smart Hardware Database
 
-Open structured dataset mapping **75 Chinese flagship smart-hardware models** to their international retail equivalents — covering **app/DNS region-lock enforcement**, **100V/120V/230V voltage & plug hardware differences**, **regional certifications (CCC vs. UL/FCC/CE/PSE/TELEC)**, and **domestic release lead times**.
+Open structured dataset mapping **79 Chinese flagship smart-hardware models** to their international retail equivalents — covering **app/DNS region-lock enforcement**, **100V/120V/230V voltage & plug hardware differences**, **regional certifications (CCC vs. UL/FCC/CE/PSE/TELEC)**, and **domestic release lead times**.
 
 > **Need to calculate landed import costs (tariffs, VAT, heavy-battery freight & step-up transformers) vs. local warranty, or read 6-month domestic failure logs in your language?**
 > Use the interactive engine at **[CNvsGlobal.com](https://cnvsglobal.com/)** — available in 7 markets:
@@ -10,7 +10,7 @@ Open structured dataset mapping **75 Chinese flagship smart-hardware models** to
 
 | File | Description |
 |---|---|
-| [`cn-vs-global-models.json`](./cn-vs-global-models.json) | Full structured JSON for all 75 audited models (SKU aliases, region-lock mechanism, voltage, certifications, reliability scores, detail URLs) |
+| [`cn-vs-global-models.json`](./cn-vs-global-models.json) | Full structured JSON for all 79 audited models (SKU aliases, region-lock mechanism, voltage, certifications, reliability scores, detail URLs) |
 | [`models-comparison.csv`](./models-comparison.csv) | Flat spreadsheet-ready CSV for filtering in Excel, Google Sheets, DuckDB, or pandas |
 
 ## Region-Lock Risk Legend
@@ -27,9 +27,9 @@ Open structured dataset mapping **75 Chinese flagship smart-hardware models** to
 - [DJI Care Refresh & Warranty: China vs. US/EU Rules](https://cnvsglobal.com/guides/dji-care-refresh-and-warranty-china-vs-us-eu-rules/)
 - [EcoFlow Battery Jump & BMS Recalibration Guide](https://cnvsglobal.com/guides/ecoflow-battery-jump-bms-recalibration-guide/)
 
-## Model Quick Reference (75 Models)
+## Model Quick Reference (79 Models)
 
-### Robot Vacuums (20 Models) — [Category Hub](https://cnvsglobal.com/robot-vacuums/)
+### Robot Vacuums (21 Models) — [Category Hub](https://cnvsglobal.com/robot-vacuums/)
 
 | Global Model | Chinese Domestic SKU | Region Lock | Voltage (CN → Global) | Detail |
 |---|---|---|---|---|
@@ -53,6 +53,7 @@ Open structured dataset mapping **75 Chinese flagship smart-hardware models** to
 | **Ecovacs Deebot X2 Omni** | `Ecovacs Deebot X2` | `HARD LOCK` Hard Cloud/+86/Mandarin-Only YIKO | 220V/50Hz (~1,050W heated dock) → 100–120V/60Hz (US/CA) or 220–240V/50Hz (EU/UK/AU) | [Audit](https://cnvsglobal.com/model/ecovacs-deebot-x2-omni-reliability-issues/) |
 | **Mova P50 Pro Ultra** | `Mova P50 Pro Ultra/Dreame Sub-Brand Line (Mova P50 Pro Ultra)` | `HARD LOCK` Hard Cloud/Regional App Lock | 220V/50Hz (~1,100W heated dock) → 100–120V/60Hz (US/CA) or 220–240V/50Hz (EU/UK/AU) | [Audit](https://cnvsglobal.com/model/mova-p50-pro-ultra-vs-dreame-l40-ultra/) |
 | **Roborock Qrevo Pro** | `Roborock P10 Pro` | `HARD LOCK` Hard Cloud/IP/+86 Region Lock | 220V/50Hz (~1,000W heated dock) → 100–120V/60Hz (US/CA) or 220–240V/50Hz (EU/UK/AU) | [Audit](https://cnvsglobal.com/model/roborock-qrevo-pro-vs-p10-pro/) |
+| **Narwal Flow** | `Narwal Xiaoyao 002/002 Max` | `HARD LOCK` Hard Cloud/+86 App Lock | 220V/50Hz (heated hot-water dock + hot-air dryer) → 100–120V/60Hz (US/CA) or 220–240V/50Hz (EU/UK/AU) | [Audit](https://cnvsglobal.com/model/narwal-flow-vs-xiaoyao-002-track-mop/) |
 
 ### 3D Printers & Lasers (11 Models) — [Category Hub](https://cnvsglobal.com/3d-printers-lasers/)
 
@@ -70,7 +71,7 @@ Open structured dataset mapping **75 Chinese flagship smart-hardware models** to
 | **xTool S1 (20W/40W Enclosed Diode Laser)** | `xTool S1` | `UNLOCKED` Unlocked Software — FDA & Heavy Freight Warranty Trap | 100–240V/50–60Hz External DC Power Brick (~240W) → 100–240V/50–60Hz Universal Brick | [Audit](https://cnvsglobal.com/model/xtool-s1-china-import-warranty-fda/) |
 | **xTool F1 Ultra (20W Fiber + 20W Diode)** | `xTool F1 Ultra` | `UNLOCKED` Unlocked Software — High-Value Warranty & FDA Trap | 100–240V/50–60Hz External DC PSU (~240W) → 100–240V/50–60Hz Universal PSU | [Audit](https://cnvsglobal.com/model/xtool-f1-ultra-china-import-fda-warranty/) |
 
-### RTK & LiDAR Robotic Mowers (7 Models) — [Category Hub](https://cnvsglobal.com/robotic-mowers/)
+### RTK & LiDAR Robotic Mowers (8 Models) — [Category Hub](https://cnvsglobal.com/robotic-mowers/)
 
 | Global Model | Chinese Domestic SKU | Region Lock | Voltage (CN → Global) | Detail |
 |---|---|---|---|---|
@@ -81,6 +82,7 @@ Open structured dataset mapping **75 Chinese flagship smart-hardware models** to
 | **Segway Navimow i105N/i110N** | `Segway Navimow i105N` | `YELLOW` Regional Cellular/App Binding + Local Warranty | 100–240V/50–60Hz Outdoor PSU → 100–240V/50–60Hz Universal Outdoor PSU | [Audit](https://cnvsglobal.com/model/segway-navimow-i105n-long-term-issues/) |
 | **Segway Navimow X3 Series (X315/X330/X350)** | `Segway Navimow X3` | `YELLOW` Dealer-Channel/Regional Cellular Lock | 100–240V/50–60Hz High-Speed Outdoor Charger → 100–240V/50–60Hz Universal Outdoor Charger | [Audit](https://cnvsglobal.com/model/segway-navimow-x3-reliability-rtk/) |
 | **Ecovacs GOAT G1 (800/1600/2000)** | `Ecovacs GOAT G1` | `HARD LOCK` Hard Cloud/Regional ECOVACS HOME Lock | 100–240V/50–60Hz Outdoor Charger → 100–240V/50–60Hz Outdoor Charger | [Audit](https://cnvsglobal.com/model/ecovacs-goat-g1-beacon-navigation-issues/) |
+| **Mammotion LUBA mini 2 AWD (1000/1500)** | `—` | `UNLOCKED` Export-Only — Regional 4G/NetRTK Service & Warranty Risk | 100–240V/50–60Hz outdoor power adapter (regional plug) → 100–240V/50–60Hz outdoor power adapter | [Audit](https://cnvsglobal.com/model/mammotion-luba-mini-2-awd-netrtk-reliability/) |
 
 ### Cordless Pool Cleaners (11 Models) — [Category Hub](https://cnvsglobal.com/pool-cleaners/)
 
@@ -98,7 +100,7 @@ Open structured dataset mapping **75 Chinese flagship smart-hardware models** to
 | **Wybot S2** | `Wybot S2` | `UNLOCKED` Unlocked Global Product — Regional Warranty Only | 100–240V/50–60Hz DC Charger → 100–240V/50–60Hz Universal DC Charger | [Audit](https://cnvsglobal.com/model/wybot-s2-issues-reliability/) |
 | **Wybot C1** | `Wybot C1` | `UNLOCKED` Unlocked Global Product — Regional Warranty Only | 100–240V/50–60Hz DC Charger → 100–240V/50–60Hz Universal DC Charger | [Audit](https://cnvsglobal.com/model/wybot-c1-budget-pool-robot-issues-reliability/) |
 
-### Balcony Solar, Power Stations & Cameras (15 Models) — [Category Hub](https://cnvsglobal.com/power-stations-cameras/)
+### Balcony Solar, Power Stations & Cameras (17 Models) — [Category Hub](https://cnvsglobal.com/power-stations-cameras/)
 
 | Global Model | Chinese Domestic SKU | Region Lock | Voltage (CN → Global) | Detail |
 |---|---|---|---|---|
@@ -117,6 +119,8 @@ Open structured dataset mapping **75 Chinese flagship smart-hardware models** to
 | **Zendure SolarFlow 2400 AC (+ AB2000S/AB3000X)** | `Zendure SolarFlow 2400 AC` | `HARD LOCK` Hard Regional Grid-Tie Lock (230V/50Hz EU Only + 800W vs 2,400W Rules) | EU-Built Export Model: 230V/50Hz AC-Coupled (800W Schuko/2,400W Dedicated Circuit) → 230V/50Hz EU Only (VDE-AR-N 4105/CE) | [Audit](https://cnvsglobal.com/model/zendure-solarflow-2400-ac-balkonkraftwerk-reliability/) |
 | **Anker SOLIX Solarbank 2 E1600 Pro** | `Anker SOLIX Solarbank 2 E1600 Pro` | `HARD LOCK` Hard Regional Grid-Tie Lock (230V/50Hz EU VDE-AR-N 4105 Only) | EU-Built Export Model: 230V/50Hz Schuko (800W Grid-Tie + 1,000W–1,200W Off-Grid AC Socket) → 230V/50Hz EU Only (CE/VDE-AR-N 4105) | [Audit](https://cnvsglobal.com/model/anker-solix-solarbank-2-e1600-pro-winter-reliability/) |
 | **Marstek Venus E (5.12 kWh AC-Speicher)** | `Marstek Venus E` | `HARD LOCK` Hard Regional Grid-Tie Lock (230V/50Hz EU Only + 60 kg Hazmat Weight) | EU-Built Export Model: 230V/50Hz Pure AC-Coupled (800W Schuko/2,500W Dedicated Circuit) → 230V/50Hz EU Only (CE/VDE-AR-N 4105) | [Audit](https://cnvsglobal.com/model/marstek-venus-e-5kwh-ac-speicher-reliability/) |
+| **DJI Mavic 4 Pro** | `DJI Mavic 4 Pro` | `UNLOCKED` Unlocked — GPS Auto FCC/CE Switch, No EU C2 Label & China-Only Warranty | USB-C PD fast charging hub (universal 100–240V brick) → USB-C PD universal worldwide | [Audit](https://cnvsglobal.com/model/dji-mavic-4-pro-china-vs-global-c2-care-refresh/) |
+| **Insta360 X5** | `Insta360 X5` | `UNLOCKED` Unlocked App — Regional Warranty, Care Plan & Japan Risk | USB-C charging (universal) → USB-C charging (universal) | [Audit](https://cnvsglobal.com/model/insta360-x5-china-vs-global-warranty-giteki/) |
 
 ### No-Subscription Local Security Cameras (11 Models) — [Category Hub](https://cnvsglobal.com/security-cameras/)
 
