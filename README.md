@@ -1,6 +1,6 @@
 # Chinese-Domestic vs. Global Smart Hardware Database
 
-Open structured dataset mapping **79 Chinese flagship smart-hardware models** to their international retail equivalents — covering **app/DNS region-lock enforcement**, **100V/120V/230V voltage & plug hardware differences**, **regional certifications (CCC vs. UL/FCC/CE/PSE/TELEC)**, and **domestic release lead times**.
+Open structured dataset mapping **89 Chinese flagship smart-hardware models** to their international retail equivalents — covering **app/DNS region-lock enforcement**, **100V/120V/230V voltage & plug hardware differences**, **regional certifications (CCC vs. UL/FCC/CE/PSE/TELEC)**, and **domestic release lead times**.
 
 > **Need to calculate landed import costs (tariffs, VAT, heavy-battery freight & step-up transformers) vs. local warranty, or read 6-month domestic failure logs in your language?**
 > Use the interactive engine at **[CNvsGlobal.com](https://cnvsglobal.com/)** — available in 7 markets:
@@ -10,7 +10,7 @@ Open structured dataset mapping **79 Chinese flagship smart-hardware models** to
 
 | File | Description |
 |---|---|
-| [`cn-vs-global-models.json`](./cn-vs-global-models.json) | Full structured JSON for all 79 audited models (SKU aliases, region-lock mechanism, voltage, certifications, reliability scores, detail URLs) |
+| [`cn-vs-global-models.json`](./cn-vs-global-models.json) | Full structured JSON for all 89 audited models (SKU aliases, region-lock mechanism, voltage, certifications, reliability scores, detail URLs) |
 | [`models-comparison.csv`](./models-comparison.csv) | Flat spreadsheet-ready CSV for filtering in Excel, Google Sheets, DuckDB, or pandas |
 
 ## Region-Lock Risk Legend
@@ -27,7 +27,7 @@ Open structured dataset mapping **79 Chinese flagship smart-hardware models** to
 - [DJI Care Refresh & Warranty: China vs. US/EU Rules](https://cnvsglobal.com/guides/dji-care-refresh-and-warranty-china-vs-us-eu-rules/)
 - [EcoFlow Battery Jump & BMS Recalibration Guide](https://cnvsglobal.com/guides/ecoflow-battery-jump-bms-recalibration-guide/)
 
-## Model Quick Reference (79 Models)
+## Model Quick Reference (89 Models)
 
 ### Robot Vacuums (21 Models) — [Category Hub](https://cnvsglobal.com/robot-vacuums/)
 
