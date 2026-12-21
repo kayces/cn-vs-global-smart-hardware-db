@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-22",
-  "part_pack_count": 31,
+  "part_pack_count": 35,
   "checker_url": "https://cnvsglobal.com/parts-compatibility/",
   "parts": [
     {
@@ -434,7 +434,63 @@
       "compatible_model_count": 4,
       "compatible_models": "aqara-smart-lock-u200, aqara-smart-lock-u300, aqara-smart-lock-u100, aqara-camera-hub-g5-pro",
       "fit_verdict": "Provides both a high-gain Thread Border Router for Matter-over-Thread locks (Aqara U200 & U300) AND a Zigbee 3.0 Matter bridge for the Aqara U100 deadbolt\u2014with PoE Ethernet stability and full per-user remote PIN/fingerprint audit logs.",
-      "trap_warning": "THREAD VS. ZIGBEE & CN SERVER DOUBLE TRAP: 1) An Apple HomePod mini acts as a Thread Border Router for U200/U300, but CANNOT bridge Zigbee 3.0 for the Aqara U100 (U100 requires an Aqara Zigbee hub)! 2) NEVER import a Mainland China version Aqara Hub M3\u2014CN hubs lock strictly to Mainland China servers and refuse to pair Global U100/G5 devices!",
+      "trap_warning": "THREAD VS. ZIGBEE & CN SERVER DOUBLE TRAP: 1) An Apple HomePod mini acts as a Thread Border Router for U300/U200, but CANNOT bridge Zigbee 3.0 for the Aqara U100 (U100 requires an Aqara Zigbee hub)! 2) NEVER import a Mainland China version Aqara Hub M3\u2014CN hubs lock strictly to Mainland China servers and refuse to pair Global U100/G5 devices!",
+      "checker_url": "https://cnvsglobal.com/parts-compatibility/"
+    },
+    {
+      "id": "sandisk-max-endurance-256gb-dashcam-card",
+      "brand": "SanDisk/WD Purple",
+      "part_type": "dashcam-bom",
+      "name": "SanDisk MAX Endurance/WD Purple 256GB U3 V30 High-Temp (-25\u00b0C to 85\u00b0C) 4K Dashcam microSD",
+      "oem_sku": "SDSQQVR-256G-GN6IA (120,000 Hrs \u00b7 85\u00b0C Rated \u00b7 15-Yr Warranty)",
+      "price_usd": 42,
+      "replace_cycle": "Format in-camera every 60 days; rated up to 120,000 hrs continuous 4K loop",
+      "compatible_model_count": 9,
+      "compatible_models": "viofo-a329, viofo-a229-pro, vantrue-n4-pro, vantrue-n5, 70mai-4k-omni-x800, 70mai-dash-cam-4k-a810, ddpai-z60-4k, ddpai-n5-dual, blackvue-dr970x-2ch-plus",
+      "fit_verdict": "Mandatory U3/V30 high-temp endurance storage across all 4K 60fps and multi-channel STARVIS 2 dashcams (VIOFO A329/A229 Pro, Vantrue N4 Pro/N5, BlackVue DR970X Plus, 70mai X800/A810, DDPAI Z60/N5): sustains 60\u201390 Mbps 4K multi-stream writes at up to 85\u00b0C (185\u00b0F) windshield heat.",
+      "trap_warning": "SUMMER WINDSHIELD SD FREEZE & VOIDED WARRANTY TRAP: Standard red/grey SanDisk Ultra or gaming A1/A2 TLC microSD cards throttle and lock into permanent read-only failure within 60\u2013120 days inside a 70\u00b0C parked car\u2014silently failing to record the exact crash you bought a dashcam for, while voiding SanDisk's non-dashcam warranty! Never insert non-Endurance cards in 4K dashcams.",
+      "checker_url": "https://cnvsglobal.com/parts-compatibility/"
+    },
+    {
+      "id": "lifepo4-dashcam-parking-battery-pack",
+      "brand": "BlackboxMyCar/Cellink",
+      "part_type": "dashcam-bom",
+      "name": "96Wh Automotive LiFePO4 Dashcam Parking Battery Pack (PowerCell 8/Cellink NEO 8+ \u00b7 Zero EV 12V Drain)",
+      "oem_sku": "12.8V 7,500mAh/96Wh LiFePO4 (ACC-Only Fast Charge \u00b7 20\u201330h 2CH 4K Sentry)",
+      "price_usd": 329,
+      "replace_cycle": "1,500\u20132,000+ LiFePO4 charge cycles (5\u20137 years service life)",
+      "compatible_model_count": 8,
+      "compatible_models": "powercell-8-lifepo4-parking-battery, viofo-a329, viofo-a229-pro, vantrue-n4-pro, vantrue-n5, blackvue-dr970x-2ch-plus, 70mai-4k-omni-x800, ddpai-z60-4k",
+      "fit_verdict": "100% isolates overnight 4K parking surveillance from your vehicle's 12V battery: charges in ~50 mins via an ACC-switched circuit while driving and drops parked draw on Tesla 16V rails, Hyundai Ioniq 5/Kia EV6 ICCU systems, and small Toyota/Honda hybrid 12V batteries to an absolute 0.00A.",
+      "trap_warning": "USB POWERBANK CABIN FIRE & EV ICCU DRAIN TRAP: 1) NEVER leave a consumer smartphone USB Li-ion/LiPo powerbank in a 70\u00b0C sunlit car\u2014pouch NMC cells swell and catch fire, and 5V USB banks cannot trigger 3-wire ACC parking mode! 2) Never wire a 4K dashcam straight to constant BATT+ for 12\u201348h overnight sentry on EVs or hybrids\u2014use automotive LiFePO4 only.",
+      "checker_url": "https://cnvsglobal.com/parts-compatibility/"
+    },
+    {
+      "id": "hardwire-kit-multi-fuse-tap-bundle",
+      "brand": "VIOFO/Vantrue",
+      "part_type": "dashcam-bom",
+      "name": "USB-C 12.4V Low-Voltage Cutoff Hardwire Kit (HK4/VP05) + All-4-Size Blade Fuse Tap Kit (Micro2 \u00b7 LP-Mini \u00b7 Mini \u00b7 ATO)",
+      "oem_sku": "HK4/VP05 3-Wire USB-C Regulator + Micro2 (9.1mm)/LP-Mini/Mini (10.9mm)/ATO (19.1mm) Add-A-Circuit Set",
+      "price_usd": 29,
+      "replace_cycle": "Permanent vehicle wiring harness (always set voltage cutoff to 12.4V!)",
+      "compatible_model_count": 8,
+      "compatible_models": "viofo-a329, viofo-a229-pro, vantrue-n4-pro, vantrue-n5, 70mai-4k-omni-x800, 70mai-dash-cam-4k-a810, ddpai-z60-4k, ddpai-n5-dual",
+      "fit_verdict": "Bundling all 4 automotive blade fuse tap geometries\u2014Micro2 (9.1mm: Hyundai/Kia/Ford/Toyota), Low-Profile Mini (10.9\u00d78.7mm: Honda/Subaru/Nissan), Mini ATM (10.9\u00d716.3mm), and Regular ATO (19.1mm: VW/BMW/Trucks)\u2014eliminates mid-install hardware-store runs while enabling automatic ACC parking-mode switching with 12.4V battery cutoff protection.",
+      "trap_warning": "WRONG HARDWIRE BRAND & AIRBAG FUSE SAFETY TRAP: 1) Brand 3-wire ACC sense pins are NOT interchangeable\u2014use VIOFO HK4 for VIOFO, Vantrue VP05 for Vantrue, and 70mai UP03 for 70mai! 2) Always verify BATT+ (12V key-off) and ACC (12V key-on ONLY) with a $12 digital multimeter in 30 seconds, orient the Add-A-Circuit line-side pin correctly, and NEVER tap Airbag/SRS, ECU, Brake, or ADAS safety fuses!",
+      "checker_url": "https://cnvsglobal.com/parts-compatibility/"
+    },
+    {
+      "id": "cpl-anti-glare-polarizing-filter-dashcam",
+      "brand": "VIOFO/Vantrue/70mai",
+      "part_type": "dashcam-bom",
+      "name": "Model-Matched Circular Polarizing Lens (CPL) Anti-Glare Windshield Filter (Cuts Dashboard Reflection)",
+      "oem_sku": "VIOFO CPL-500 (A329)/CPL-300 (A229 Pro Included)/Vantrue 40mm CPL (N4 Pro & N5)",
+      "price_usd": 22,
+      "replace_cycle": "Optical multi-coated glass (wipe gently with microfiber lens cloth; never alcohol sprays)",
+      "compatible_model_count": 5,
+      "compatible_models": "viofo-a329, viofo-a229-pro, vantrue-n4-pro, vantrue-n5, blackvue-dr970x-2ch-plus",
+      "fit_verdict": "Eliminates 90%+ of bright dashboard vent reflections and wet-road sun glare on steeply raked EV and SUV windshields\u2014often the single difference between a legible hit-and-run license plate and a washed-out white dashboard reflection.",
+      "trap_warning": "CROSS-MODEL CPL LENS BEZEL MISMATCH TRAP: Dashcam CPL filters are NOT universal! VIOFO A229 Pro ALREADY includes CPL-300 in the box (don't double-buy!), VIOFO A329 uses the larger new CPL-500 housing, Vantrue N4 Pro & N5 share a 40mm screw-on ring, and 70mai 4K Omni X800's rotating gimbal pod cannot accept bulky slip-on box filters without jamming gimbal calibration!",
       "checker_url": "https://cnvsglobal.com/parts-compatibility/"
     }
   ]
