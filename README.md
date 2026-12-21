@@ -1,8 +1,8 @@
-# Chinese-Domestic vs. Global Smart Hardware Database
+# Chinese-Domestic vs. Global Smart Hardware & Spare Parts Database
 
-Open structured dataset mapping **89 Chinese flagship smart-hardware models** to their international retail equivalents — covering **app/DNS region-lock enforcement**, **100V/120V/230V voltage & plug hardware differences**, **regional certifications (CCC vs. UL/FCC/CE/PSE/TELEC)**, and **domestic release lead times**.
+Open structured dataset mapping **89 Chinese & global flagship smart-hardware models across 7 categories** (including **Matter-over-Thread & Euro Cylinder Smart Locks**) plus **31 cross-generational spare-part & accessory compatibility packs** — covering **app/DNS/+86 region-lock enforcement**, **100V/120V/230V voltage & Euro cylinder emergency-clutch hardware differences**, **regional certifications (CCC vs. UL/FCC/CE/SKG/TS007/PSE/TELEC)**, and **6-month domestic reliability logs**.
 
-> **Need to calculate landed import costs (tariffs, VAT, heavy-battery freight & step-up transformers) vs. local warranty, or read 6-month domestic failure logs in your language?**
+> **Need to calculate landed import costs (tariffs, VAT, heavy-battery freight & step-up transformers), verify Euro Profile Cylinder / US Deadbolt smart-lock fitment, or check cross-generational spare parts in your language?**
 > Use the interactive engine at **[CNvsGlobal.com](https://cnvsglobal.com/)** — available in 7 markets:
 > [English (US/Global)](https://cnvsglobal.com/) · [German (DACH / 19% EUSt)](https://cnvsglobal.com/de/) · [Japanese (100V / PSE / TELEC)](https://cnvsglobal.com/ja/) · [Finnish (FI / 25.5% ALV)](https://cnvsglobal.com/fi/) · [Swedish (SE / 25% moms)](https://cnvsglobal.com/sv/) · [Dutch (NL / 21% BTW)](https://cnvsglobal.com/nl/) · [French (FR / 20% TVA)](https://cnvsglobal.com/fr/)
 
@@ -10,24 +10,25 @@ Open structured dataset mapping **89 Chinese flagship smart-hardware models** to
 
 | File | Description |
 |---|---|
-| [`cn-vs-global-models.json`](./cn-vs-global-models.json) | Full structured JSON for all 89 audited models (SKU aliases, region-lock mechanism, voltage, certifications, reliability scores, detail URLs) |
-| [`models-comparison.csv`](./models-comparison.csv) | Flat spreadsheet-ready CSV for filtering in Excel, Google Sheets, DuckDB, or pandas |
+| [`cn-vs-global-models.json`](./cn-vs-global-models.json) | Full structured JSON for all 89 audited models across 7 categories (SKU aliases, region-lock mechanism, voltage, certifications, reliability scores, detail URLs) |
+| [`models-comparison.csv`](./models-comparison.csv) | Flat spreadsheet-ready CSV for filtering all 89 hardware models in Excel, Google Sheets, DuckDB, or pandas |
+| [`parts-compatibility.json`](./parts-compatibility.json) / [`parts-compatibility.csv`](./parts-compatibility.csv) | 31 cross-generational spare-part & Euro double-clutch cylinder packs exposing wrong-collar/wrong-cylinder buyer traps |
 
 ## Region-Lock Risk Legend
 
-- **`HARD LOCK` (`red`)**: Server-side IP geo-block, mandatory mainland China `+86` phone verification, or SN-bound app lockdown (e.g., mainland Roborock / Dreame / Narwal / Ecovacs robot vacuums used outside China).
-- **`WORKAROUND` (`amber`)**: Cloud app region-locked, but usable via offline/LAN-Only Mode or local firmware profile (e.g., Bambu Lab China-domestic printers running LAN-Only Mode — see [Bambu Lab LAN-Only Guide](https://cnvsglobal.com/guides/bambu-lab-china-version-lan-only-mode-complete-guide/)).
-- **`UNLOCKED` (`green`)**: No app geo-block, though AC voltage (220V/50Hz vs. 120V/60Hz or 100V), plug type, warranty coverage, or lithium-battery shipping rules still apply.
+- **`HARD LOCK` (`red`)**: Server-side IP geo-block, mandatory mainland China `+86` phone verification, or SN-bound app lockdown (e.g., mainland Roborock / Dreame / Narwal / Ecovacs robot vacuums or China-only Xiaomi mortise locks used outside China).
+- **`WORKAROUND` (`amber`)**: Cloud app region-locked, but usable via offline/LAN-Only Mode or local Matter/Zigbee bridge (e.g., Bambu Lab China-domestic printers running LAN-Only Mode — see [Bambu Lab LAN-Only Guide](https://cnvsglobal.com/guides/bambu-lab-china-version-lan-only-mode-complete-guide/)).
+- **`UNLOCKED` (`green`)**: No app geo-block (such as global Matter-over-Thread smart locks like Aqara U200, Nuki Ultra, SwitchBot Lock Pro, or Reolink local NVR cameras), though AC voltage, Euro cylinder double-clutch emergency function (*Not- und Gefahrenfunktion*), or US deadbolt fitment rules still apply.
 
-## Engineering Guides & Category Hubs
+## Engineering Guides & 7 Category Hubs
 
-- [Robot Vacuums](https://cnvsglobal.com/robot-vacuums/) · [3D Printers & Lasers](https://cnvsglobal.com/3d-printers-lasers/) · [Robotic Mowers](https://cnvsglobal.com/robotic-mowers/) · [Cordless Pool Cleaners](https://cnvsglobal.com/pool-cleaners/) · [Power Stations, Balcony Solar & Cameras](https://cnvsglobal.com/power-stations-cameras/) · [No-Subscription Security Cameras](https://cnvsglobal.com/security-cameras/) · [Parts & Consumables Compatibility Hub](https://cnvsglobal.com/parts-compatibility/)
+- [Robot Vacuums](https://cnvsglobal.com/robot-vacuums/) · [3D Printers & Lasers](https://cnvsglobal.com/3d-printers-lasers/) · [Robotic Mowers](https://cnvsglobal.com/robotic-mowers/) · [Cordless Pool Cleaners](https://cnvsglobal.com/pool-cleaners/) · [Power Stations, Balcony Solar & Cameras](https://cnvsglobal.com/power-stations-cameras/) · [No-Subscription Security Cameras](https://cnvsglobal.com/security-cameras/) · [Smart Locks (Matter / Euro Cylinder / Deadbolt)](https://cnvsglobal.com/smart-locks/) · [Cross-Gen Parts & Consumables Hub](https://cnvsglobal.com/parts-compatibility/)
 - [Why Chinese Robot Vacuums Are Region-Locked (DNS & App Geo-Blocks Explained)](https://cnvsglobal.com/guides/why-chinese-robot-vacuums-are-region-locked-dns-explained/)
 - [220V Chinese Appliances in 110V USA: Step-Up Transformer Risks](https://cnvsglobal.com/guides/220v-chinese-appliances-in-110v-usa-step-up-transformer-risks/)
 - [DJI Care Refresh & Warranty: China vs. US/EU Rules](https://cnvsglobal.com/guides/dji-care-refresh-and-warranty-china-vs-us-eu-rules/)
 - [EcoFlow Battery Jump & BMS Recalibration Guide](https://cnvsglobal.com/guides/ecoflow-battery-jump-bms-recalibration-guide/)
 
-## Model Quick Reference (89 Models)
+## Model Quick Reference (89 Models · 7 Categories)
 
 ### Robot Vacuums (21 Models) — [Category Hub](https://cnvsglobal.com/robot-vacuums/)
 
@@ -137,6 +138,59 @@ Open structured dataset mapping **89 Chinese flagship smart-hardware models** to
 | **TP-Link Tapo C520WS** | `TP-Link Tapo C520WS` | `YELLOW` Strict Ecosystem Split | 100–240V/50–60Hz -> 9V DC Outdoor Adapter → 100–240V/50–60Hz Universal -> 9V DC Adapter | [Audit](https://cnvsglobal.com/model/tp-link-tapo-c520ws-wired-247-no-subscription/) |
 | **Aqara Camera Hub G5 Pro (PoE/Wi-Fi)** | `Aqara G5 Pro` | `HARD LOCK` Hard Regional Server Lock (CN Aqara Locked to Mainland China Server) | PoE (IEEE 802.3af) or 5V/2A USB-C (Wi-Fi Variant) → PoE (802.3af) or 5V/2A USB-C Universal | [Audit](https://cnvsglobal.com/model/aqara-camera-hub-g5-pro-region-lock-hksv/) |
 | **Xiaomi Outdoor Camera CW700S/C500 Dual** | `Xiaomi CW700S/C500` | `HARD LOCK` Hard Cloud/Mi Home Mainland Server + +86 Region Lock | 100–240V/50–60Hz -> 12V/1A DC Adapter (CN Type A Plug) → 100–240V/50–60Hz Universal -> 12V/1A DC (Regional Plug) | [Audit](https://cnvsglobal.com/model/xiaomi-outdoor-camera-cw700s-c500-china-region-lock/) |
+
+### Matter-over-Thread, Euro Cylinder & Deadbolt Smart Locks (10 Models) — [Category Hub](https://cnvsglobal.com/smart-locks/)
+
+| Global Model | Chinese Domestic SKU | Region Lock | Voltage (CN → Global) | Detail |
+|---|---|---|---|---|
+| **Aqara Smart Lock U200 (Kit w/NFC Fingerprint Keypad)** | `Aqara U200` | `UNLOCKED` Unlocked Global Matter-over-Thread & Apple Home Key — Check Cylinder Emergency Clutch | 7.4V Li-ion Rechargeable Pack (Lock) + 4× AAA or 12V–24V AC/DC Bell Wire (Keypad) → USB-C 5V Charging Pack (~6 Months) + 4× AAA/12V–24V AC/DC Doorbell Wiring | [Audit](https://cnvsglobal.com/model/aqara-smart-lock-u200-euro-cylinder-matter-home-key/) |
+| **Aqara Smart Lock U300 (Matter-over-Thread Lever Lock)** | `Aqara U300` | `UNLOCKED` Unlocked Global Matter-over-Thread Lever — US/CA Single-Bore Tabular Latch Only | 4× AA Alkaline Batteries (~10 Months) + USB-C Emergency Jump Port → 4× AA Batteries (~10 Months) + Exterior USB-C Emergency Power Port | [Audit](https://cnvsglobal.com/model/aqara-smart-lock-u300-lever-matter-thread-home-key/) |
+| **Aqara Smart Lock U100 (Deadbolt)** | `Aqara Smart Lock U100` | `YELLOW` Zigbee 3.0 Hub Dependency + Regional Aqara Server Split (CN vs Global Hubs) | 4× AA Alkaline Batteries (~8 Months) + USB-C Emergency Port → 4× AA Alkaline Batteries (~8 Months) + USB-C Emergency Port | [Audit](https://cnvsglobal.com/model/aqara-smart-lock-u100-zigbee-home-key-region-lock/) |
+| **Xiaomi Smart Door Lock M20/E20 Cat-Eye (CN Import)** | `M20/E20 WiFi` | `HARD LOCK` Hard Mi Home Mainland China Lock + Incompatible Chinese 6068 Mortise Pocket | 8× AA Alkaline (Lock Control) + 5,000 mAh 7.4V Li-ion Pack (Peephole Camera) → Incompatible Carpentry + Mainland China Cloud Server Dependency | [Audit](https://cnvsglobal.com/model/xiaomi-smart-door-lock-m20-e20-6068-mortise-china-lock/) |
+| **SwitchBot Lock Ultra** | `SwitchBot Lock Ultra` | `UNLOCKED` Unlocked Global Retrofit King — Fits US Mortise, Japan MIWA/GOAL & EU Euro Cylinders | 4,200 mAh Rechargeable Li-ion Main Pack + CR123A Backup + Emergency Supercapacitor → Triple-Power System: USB-C Rechargeable Pack (9–12 Mo) + CR123A 5-Yr Backup + Supercapacitor | [Audit](https://cnvsglobal.com/model/switchbot-lock-ultra-retrofit-mortise-miwa-euro-cylinder/) |
+| **SwitchBot Lock Pro** | `SwitchBot Lock Pro` | `UNLOCKED` Unlocked Global Budget Retrofit — Supports Short 10°–360° Throws & Standard AA Cells | 4× AA Alkaline Batteries (6–9 Months) or Optional Dual Power Pack (12 Months) → 4× AA 1.5V Batteries (6–9 Months) or SwitchBot Rechargeable Dual Power Pack | [Audit](https://cnvsglobal.com/model/switchbot-lock-pro-retrofit-euro-cylinder-miwa-review/) |
+| **Nuki Smart Lock Ultra (Includes SKG*** Universal Cylinder)** | `Nuki Smart Lock Ultra` | `UNLOCKED` European Engineered Benchmark — Includes SKG*** Emergency Cylinder Out of the Box | Built-in Li-Polymer Battery (~6–12 Months) w/Magnetic Breakaway Charging Cable → Internal Li-Po Pack (Magnetic Safe-Release On-Door Charging in 2 Hours) | [Audit](https://cnvsglobal.com/model/nuki-smart-lock-ultra-skg3-universal-cylinder-matter/) |
+| **Nuki Smart Lock Pro (4th Gen)** | `Nuki Smart Lock Pro` | `UNLOCKED` Unlocked European Master-Key Retrofit — Built-In Wi-Fi, Matter-over-Thread & Local MQTT | Removable Nuki Power Pack (NiMH USB-C Rechargeable · 4–9 Months) → Removable USB-C Nuki Power Pack (6–9 Mo on Thread · 4–6 Mo on Direct Wi-Fi) | [Audit](https://cnvsglobal.com/model/nuki-smart-lock-pro-4th-gen-euro-cylinder-emergency-function/) |
+| **Yale Linus Smart Lock L2** | `Yale Linus L2` | `UNLOCKED` ASSA ABLOY European & Nordic Standard — Euro Profile & Scandinavian Oval Cylinder Support | Removable Rechargeable Dual-18650 Li-ion Pack (Up to 6 Months via USB-C) → Removable USB-C Rechargeable Li-ion Battery Pack (~6 Months on Wi-Fi) | [Audit](https://cnvsglobal.com/model/yale-linus-smart-lock-l2-euro-scandinavian-cylinder/) |
+| **Schlage Encode Plus Smart WiFi Deadbolt** | `Schlage Encode Plus` | `UNLOCKED` North American ANSI/BHMA Grade 1 Benchmark — Native Thread, Wi-Fi & Apple Home Key | 4× AA Alkaline Batteries (Up to 12 Mo on Thread · ~6 Mo on Direct Wi-Fi) → 4× 1.5V AA Alkaline Batteries (No Proprietary Pack Required) | [Audit](https://cnvsglobal.com/model/schlage-encode-plus-home-key-deadbolt-fitment-reliability/) |
+
+## Cross-Generational Spare Parts & Smart-Lock Cylinder Matrix (31 Verified Packs)
+
+Interactive model-to-part filter: **[Cross-Gen Parts & Consumables Compatibility Checker (`cnvsglobal.com/parts-compatibility/`)](https://cnvsglobal.com/parts-compatibility/)**
+
+| Spare Part / Accessory Pack | Brand | OEM / Platform SKU | Typ. Price | Fits | Interactive Fit Check |
+|---|---|---|---|---|---|
+| **Roborock 2.7L Narrow-Collar Disposable Dust Bags (6-Pack)** | `Roborock` | `SDCD05RR/Qrevo & S8 MaxV & Saros Dock Series` | $22 | 9 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Roborock DuoDivide™ Zero-Tangle Split Main Brush** | `Roborock` | `DuoDivide Anti-Tangle Roller (Curv/Edge/Saros Platform)` | $29 | 5 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Roborock DuoRoller Riser™ Counter-Rotating Dual Rubber Brush Pair** | `Roborock` | `DuoRoller Pair (S8 MaxV/Qrevo Master/Qrevo Slim)` | $32 | 3 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Roborock 135mm Dual-Spinning Microfiber Mop Pads (4–6 Pair Pack)** | `Roborock` | `SXTB04RR/Qrevo & Saros 10R Rotating Mop Cloths` | $19 | 7 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Roborock VibraRise Sonic Flat Mop Cloth + Mini Edge Mop Kit** | `Roborock` | `VibraRise 3.0/4.0 Flat Wedge Pad + Side Edge Pad` | $24 | 2 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Dreame/Mova 3.2L Auto-Empty Base Station Dust Bags (6–10 Pack)** | `Dreame` | `RDB8/3.2L Universal X & L Series Bag` | $21 | 5 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Dreame TriCut™ Hair-Cutting Anti-Tangle Roller Brush 2.0** | `Dreame` | `RMB7/TriCut Brush 2.0` | $39 | 4 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Dreame HyperStream™ Detangling DuoBrush Set (X50 Series)** | `Dreame` | `X50 HyperStream Dual-Roller Set` | $36 | 1 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Dreame/Mova 136mm MopExtend Microfiber Spinning Pads (6-Pack)** | `Dreame` | `RMP8/136mm Rotary Mop Cloths` | $18 | 5 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **pH-Neutral Low-Foam Robot Vacuum Floor Solution (1L Concentrate) + Silver-Ion Block** | `Multi-Brand Safe` | `1:200 Neutral Polymer Formula (Heated-Dock Safe)` | $23 | 15 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Narwal Freo Z Ultra 2.5L Base Dust Bags & Reuleaux Triangular Mop Pads** | `Narwal` | `Freo Z Base Bag (Dock) + Triangular Mop Cloths` | $26 | 2 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Ecovacs OZMO Roller Cylindrical Scrubbing Sleeve & Antibacterial Dust Bags** | `Ecovacs` | `X8 Pro Omni OZMO Roller + ZeroTangle 2.0 Kit` | $31 | 3 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Bambu Lab Hardened Steel 0.4mm Complete Hotend Assembly (P1-Series vs X1-Series)** | `Bambu Lab` | `FAH001 (X1 Series) vs FAH017 (P1S/P1P Series)` | $35 | 2 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Bambu Lab A1/A1 Mini Magnetic Quick-Swap Hotend (0.2/0.4/0.6mm Hardened)** | `Bambu Lab` | `FAH020/A1 Series Wire-Free Clip-In Nozzle` | $14 | 2 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Bambu Lab H2D High-Flow Dual-Extruder Quick-Swap Hotend** | `Bambu Lab` | `H2D Series Auto-ID High-Flow Nozzle` | $29 | 1 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Bambu Lab 256×256mm Dual-Sided Textured/Smooth PEI Spring-Steel Build Plate** | `Bambu Lab` | `FAP008/256×256 mm Magnetic PEI Sheet` | $32 | 3 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Aiper 3µm MicroMesh™ Ultra-Fine Silt & Algae Filter Insert** | `Aiper` | `AIPJ029 (S1/N1 3.5L) vs S1 Pro (5L Basket Variant)` | $45 | 3 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Slotted Titanium-Coated 0.75mm Endurance Mower Blades + M4 Coated Screws (36-Pack)** | `Mammotion/Universal` | `LUBA 2/LUBA 1/YUKA & Husqvarna Endurance Slotted Spec` | $24 | 3 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Creality 'Unicorn' Tri-Metal Quick-Swap Nozzle Kit (K2 Plus vs K1 Max/K1C)** | `Creality` | `Unicorn Gen-2 (K2 Plus/Hi) vs Unicorn Gen-1 (K1C/K1 Max 2024)` | $25 | 2 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Beatbot Natural Chitosan Clarifying Agent Cartridge (300mL) & Dual-Layer Filter Basket** | `Beatbot` | `AquaSense Pro/AquaSense 2 Pro Dispenser Cartridge` | $39 | 4 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Segway Navimow Stainless Replacement Blade & Matched Balance Screw Kit** | `Segway Navimow` | `Navimow i-Series/H-Series (12-Pack) vs X3-Series (6-Blade Disc)` | $22 | 2 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Narwal Flow Official FlowWash™ Rolling Track Mop & Maintenance Kit** | `Narwal` | `Flow Series Track Mop Belt/Advanced Kit for Flow` | $49 | 1 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Bambu Lab H2D 350×320mm Large-Format Textured PEI Build Plate & Hardened Nozzle Spec** | `Bambu Lab` | `H2D 350×320 mm Magnetic PEI Sheet (Auto-QR Dual-Nozzle Bed)` | $59 | 1 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Mammotion OEM Titanium Endurance Blade Pack (LUBA 2 & LUBA mini 2 Main/5.5cm Edge Disc)** | `Mammotion` | `Mammotion Endurance Titanium Blade Kit (24/36 Blades + Washers & M4 Screws)` | $29 | 3 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **EcoFlow MC4-to-XT60i Intelligent Solar Charging Cable (12AWG · Full 15A Unlock)** | `EcoFlow` | `EcoFlow 3-Pin XT60i Sense Solar Cable (2.5m/3.5m 12AWG Copper)` | $29 | 3 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Insta360 X5 Official User-Replaceable Optical Lens Kit (DIY Glass Module + Toolset)** | `Insta360` | `Insta360 X5 Replacement Lens Kit (Optical Glass + Twist Grip, Blower & Gloves)` | $45 | 1 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **DJI Mavic 4 Pro Low-Noise Propellers & Triple-Camera ND8/16/32/64 Filter System** | `DJI` | `Mavic 4 Pro Prop Pairs (~$22) & ND Set (CP.MA.00000931.01)` | $49 | 1 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Reolink Solar Panel 2 (6W USB-C) & 256GB High-Endurance Surveillance microSD Bundle** | `Reolink/Samsung PRO Endurance` | `Reolink 6W USB-C Panel + Samsung PRO Endurance/SanDisk MAX Endurance 256GB` | $54 | 6 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Double-Clutch Emergency Euro Profile Cylinder (Not- und Gefahrenfunktion · SKG***/TS007 3-Star)** | `ABUS/Yale/M&C` | `EN 1303 A/B Modular 30/30 to 45/50 mm (ABUS/M&C/Yale Linus Adjustable Cylinder)` | $49 | 5 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **SwitchBot Keypad Touch/Keypad Vision & Hub Mini (Matter Enabled) Complete Lock BOM** | `SwitchBot` | `SwitchBot Hub Mini Matter + IP65 Fingerprint/NFC/3D-Face Keypad` | $79 | 2 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Aqara Hub M3 (Local Matter Controller, Thread Border Router & Zigbee 3.0 Bridge)** | `Aqara` | `HM-G01E/Global PoE & USB-C Dual-Band Matter Hub` | $129 | 4 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
 
 ## License
 
