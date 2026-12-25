@@ -1,6 +1,6 @@
 # Chinese-Domestic vs. Global Smart Hardware & Spare Parts Database
 
-Open structured dataset mapping **99 Chinese & global flagship smart-hardware models across 8 categories** (including **Matter-over-Thread & Euro Cylinder Smart Locks** and **4K STARVIS 2 Dashcams & LiFePO4 Parking Batteries**) plus **35 cross-generational spare-part & accessory compatibility packs** — covering **app/DNS/+86 region-lock enforcement**, **100V/120V/230V voltage, supercapacitor vs. lithium dashcam thermal limits & Euro cylinder emergency-clutch hardware differences**, **regional certifications (CCC vs. UL/FCC/CE/SKG/TS007/PSE/TELEC)**, and **6-month domestic reliability logs**.
+Open structured dataset mapping **159 Chinese & global flagship smart-hardware models across 8 categories** (including **Matter-over-Thread & Euro Cylinder Smart Locks** and **4K STARVIS 2 Dashcams & LiFePO4 Parking Batteries**) plus **49 cross-generational spare-part & accessory compatibility packs** — covering **app/DNS/+86 region-lock enforcement**, **100V/120V/230V voltage, supercapacitor vs. lithium dashcam thermal limits & Euro cylinder emergency-clutch hardware differences**, **regional certifications (CCC vs. UL/FCC/CE/SKG/TS007/PSE/TELEC)**, and **6-month domestic reliability logs**.
 
 > **Need to calculate landed import costs (tariffs, VAT, heavy-battery freight & step-up transformers), verify Euro Profile Cylinder / US Deadbolt smart-lock fitment, audit 4K dashcam 12V EV battery drain, or check cross-generational spare parts in your language?**
 > Use the interactive engine at **[CNvsGlobal.com](https://cnvsglobal.com/)** — available in 7 markets:
@@ -10,9 +10,9 @@ Open structured dataset mapping **99 Chinese & global flagship smart-hardware mo
 
 | File | Description |
 |---|---|
-| [`cn-vs-global-models.json`](./cn-vs-global-models.json) | Full structured JSON for all 99 audited models across 8 categories (SKU aliases, region-lock mechanism, voltage, certifications, reliability scores, detail URLs) |
-| [`models-comparison.csv`](./models-comparison.csv) | Flat spreadsheet-ready CSV for filtering all 99 hardware models in Excel, Google Sheets, DuckDB, or pandas |
-| [`parts-compatibility.json`](./parts-compatibility.json) / [`parts-compatibility.csv`](./parts-compatibility.csv) | 35 cross-generational spare-part, Euro double-clutch cylinder & 4K dashcam fuse-tap/LiFePO4 packs exposing buyer traps |
+| [`cn-vs-global-models.json`](./cn-vs-global-models.json) | Full structured JSON for all 159 audited models across 8 categories (SKU aliases, region-lock mechanism, voltage, certifications, reliability scores, detail URLs) |
+| [`models-comparison.csv`](./models-comparison.csv) | Flat spreadsheet-ready CSV for filtering all 159 hardware models in Excel, Google Sheets, DuckDB, or pandas |
+| [`parts-compatibility.json`](./parts-compatibility.json) / [`parts-compatibility.csv`](./parts-compatibility.csv) | 49 cross-generational spare-part, Euro double-clutch cylinder & 4K dashcam fuse-tap/LiFePO4 packs exposing buyer traps |
 
 ## Region-Lock Risk Legend
 
@@ -30,7 +30,7 @@ Open structured dataset mapping **99 Chinese & global flagship smart-hardware mo
 - [DJI Care Refresh & Warranty: China vs. US/EU Rules](https://cnvsglobal.com/guides/dji-care-refresh-and-warranty-china-vs-us-eu-rules/)
 - [EcoFlow Battery Jump & BMS Recalibration Guide](https://cnvsglobal.com/guides/ecoflow-battery-jump-bms-recalibration-guide/)
 
-## Model Quick Reference (99 Models · 8 Categories)
+## Model Quick Reference (159 Models · 8 Categories)
 
 ### Robot Vacuums (21 Models) — [Category Hub](https://cnvsglobal.com/robot-vacuums/)
 
@@ -74,7 +74,7 @@ Open structured dataset mapping **99 Chinese & global flagship smart-hardware mo
 | **xTool S1 (20W/40W Enclosed Diode Laser)** | `xTool S1` | `UNLOCKED` Unlocked Software — FDA & Heavy Freight Warranty Trap | 100–240V/50–60Hz External DC Power Brick (~240W) → 100–240V/50–60Hz Universal Brick | [Audit](https://cnvsglobal.com/model/xtool-s1-china-import-warranty-fda/) |
 | **xTool F1 Ultra (20W Fiber + 20W Diode)** | `xTool F1 Ultra` | `UNLOCKED` Unlocked Software — High-Value Warranty & FDA Trap | 100–240V/50–60Hz External DC PSU (~240W) → 100–240V/50–60Hz Universal PSU | [Audit](https://cnvsglobal.com/model/xtool-f1-ultra-china-import-fda-warranty/) |
 
-### RTK & LiDAR Robotic Mowers (8 Models) — [Category Hub](https://cnvsglobal.com/robotic-mowers/)
+### RTK & LiDAR Robotic Mowers (10 Models) — [Category Hub](https://cnvsglobal.com/robotic-mowers/)
 
 | Global Model | Chinese Domestic SKU | Region Lock | Voltage (CN → Global) | Detail |
 |---|---|---|---|---|
@@ -86,6 +86,8 @@ Open structured dataset mapping **99 Chinese & global flagship smart-hardware mo
 | **Segway Navimow X3 Series (X315/X330/X350)** | `Segway Navimow X3` | `WORKAROUND` Dealer-Channel/Regional Cellular Lock | 100–240V/50–60Hz High-Speed Outdoor Charger → 100–240V/50–60Hz Universal Outdoor Charger | [Audit](https://cnvsglobal.com/model/segway-navimow-x3-reliability-rtk/) |
 | **Ecovacs GOAT G1 (800/1600/2000)** | `Ecovacs GOAT G1` | `HARD LOCK` Hard Cloud/Regional ECOVACS HOME Lock | 100–240V/50–60Hz Outdoor Charger → 100–240V/50–60Hz Outdoor Charger | [Audit](https://cnvsglobal.com/model/ecovacs-goat-g1-beacon-navigation-issues/) |
 | **Mammotion LUBA mini 2 AWD (1000/1500)** | `—` | `UNLOCKED` Export-Only — Regional 4G/NetRTK Service & Warranty Risk | 100–240V/50–60Hz outdoor power adapter (regional plug) → 100–240V/50–60Hz outdoor power adapter | [Audit](https://cnvsglobal.com/model/mammotion-luba-mini-2-awd-netrtk-reliability/) |
+| **ANTHBOT Genie Series (Genie 600/1000/3000 · Full-Band RTK + 4-Camera AI Wire-Free Mower)** | `ANTHBOT Genie` | `UNLOCKED` Export-Focused Global App — Regional 4G eSIM Bands & Local US/EU Warehouse Warranty | AC 100–240V 50/60Hz Outdoor Charging Dock Adapter → AC 100–240V 50/60Hz IPX6 Weatherproof Charging Station (Regional Plug) | [Audit](https://cnvsglobal.com/model/anthbot-genie-600-1000-3000-rtk-quad-vision-robot-mower/) |
+| **HOOKII Neomow X/Neomow X Pro (3D LiDAR SLAM + Vision · Up to 4,000–6,000 m² · Front-Wheel Drive)** | `HOOKII Neomow X/X Pro` | `UNLOCKED` Unlocked Global Export Hardware — Regional 4G LTE Module & Local US/EU Warehouse Warranty | AC 100–240V 50/60Hz IPX5 Weatherproof Charging Station Adapter → AC 100–240V 50/60Hz Universal Charging Station PSU (US/EU Schuko/UK Plug) | [Audit](https://cnvsglobal.com/model/hookii-neomow-x-pro-3d-lidar-slam-robot-mower-review/) |
 
 ### Cordless Pool Cleaners (11 Models) — [Category Hub](https://cnvsglobal.com/pool-cleaners/)
 
@@ -103,7 +105,7 @@ Open structured dataset mapping **99 Chinese & global flagship smart-hardware mo
 | **Wybot S2** | `Wybot S2` | `UNLOCKED` Unlocked Global Product — Regional Warranty Only | 100–240V/50–60Hz DC Charger → 100–240V/50–60Hz Universal DC Charger | [Audit](https://cnvsglobal.com/model/wybot-s2-issues-reliability/) |
 | **Wybot C1** | `Wybot C1` | `UNLOCKED` Unlocked Global Product — Regional Warranty Only | 100–240V/50–60Hz DC Charger → 100–240V/50–60Hz Universal DC Charger | [Audit](https://cnvsglobal.com/model/wybot-c1-budget-pool-robot-issues-reliability/) |
 
-### Balcony Solar, Power Stations & Cameras (17 Models) — [Category Hub](https://cnvsglobal.com/power-stations-cameras/)
+### Balcony Solar, Power Stations & Cameras (20 Models) — [Category Hub](https://cnvsglobal.com/power-stations-cameras/)
 
 | Global Model | Chinese Domestic SKU | Region Lock | Voltage (CN → Global) | Detail |
 |---|---|---|---|---|
@@ -124,6 +126,9 @@ Open structured dataset mapping **99 Chinese & global flagship smart-hardware mo
 | **Marstek Venus E (5.12 kWh AC-Speicher)** | `Marstek Venus E` | `HARD LOCK` Hard Regional Grid-Tie Lock (230V/50Hz EU Only + 60 kg Hazmat Weight) | EU-Built Export Model: 230V/50Hz Pure AC-Coupled (800W Schuko/2,500W Dedicated Circuit) → 230V/50Hz EU Only (CE/VDE-AR-N 4105) | [Audit](https://cnvsglobal.com/model/marstek-venus-e-5kwh-ac-speicher-reliability/) |
 | **DJI Mavic 4 Pro** | `DJI Mavic 4 Pro` | `UNLOCKED` Unlocked — GPS Auto FCC/CE Switch, No EU C2 Label & China-Only Warranty | USB-C PD fast charging hub (universal 100–240V brick) → USB-C PD universal worldwide | [Audit](https://cnvsglobal.com/model/dji-mavic-4-pro-china-vs-global-c2-care-refresh/) |
 | **Insta360 X5** | `Insta360 X5` | `UNLOCKED` Unlocked App — Regional Warranty, Care Plan & Japan Risk | USB-C charging (universal) → USB-C charging (universal) | [Audit](https://cnvsglobal.com/model/insta360-x5-china-vs-global-warranty-giteki/) |
+| **Zendure SolarFlow 800/800 Pro (800W Bidirectional Plug-and-Play Balcony Battery System)** | `Zendure SolarFlow 800` | `HARD LOCK` Hard 230V/50Hz EU/FR Grid-Tie Lock (NF EN 50549/VDE-AR-N 4105 Only — Zero 120V/100V Support) | EU-Export Only: 230V/50Hz Bidirectional 800W AC Plug-In Microinverter → 230V/50Hz EU/FR Grid-Tie (Type E/F Schuko · 800W Feed-In + Bidirectional AC Charge) | [Audit](https://cnvsglobal.com/model/zendure-solarflow-800-plug-and-play-balcony-microinverter-battery/) |
+| **Dabbsson DBS2300 Plus (2,330Wh EV Semi-Solid-State LiFePO4 · 2,200W AC · Expandable to 16.66 kWh)** | `Dabbsson DBS2300 Plus` | `HARD LOCK` Hard Regional Inverter Lock (120V/60Hz US vs 230V/50Hz EU vs 100V JP — Zero Cross-Region Conversion!) | CN/EU Version: 220V–230V/50Hz ONLY (Cannot Power 120V US/100V JP Appliances) → Regional SKU: US 120V/60Hz (2,200W/3,000W P-Boost/4,400W Surge) or EU 230V/50Hz · <=15 ms UPS | [Audit](https://cnvsglobal.com/model/dabbsson-dbs2300-plus-semi-solid-state-power-station-review/) |
+| **ALLPOWERS R2500 (2,016Wh LiFePO4 · 2,500W AC · Native 12V/30A RV High-Amp Port & 15ms UPS)** | `ALLPOWERS R2500` | `HARD LOCK` Hard Regional AC Inverter Lock (120V/60Hz US vs 230V/50Hz EU vs 100V JP — Fixed Hardware SKU!) | 220V–230V/50Hz Regional Export SKU (Incompatible w/120V US/100V JP Circuits) → Regional SKU: US 120V/60Hz or EU 230V/50Hz (2,500W Continuous/4,000W Surge) + Native 12V/30A DC RV Port | [Audit](https://cnvsglobal.com/model/allpowers-r2500-2016wh-12v-30a-rv-power-station-review/) |
 
 ### No-Subscription Local Security Cameras (11 Models) — [Category Hub](https://cnvsglobal.com/security-cameras/)
 
@@ -171,7 +176,7 @@ Open structured dataset mapping **99 Chinese & global flagship smart-hardware mo
 | **BlackVue DR970X-2CH Plus (4K STARVIS 2 Stealth Cloud/LTE)** | `BlackVue DR970X-2CH Plus` | `WORKAROUND` Korean/CN Grey-Import Firmware Lock & LTE Band Mismatch — Buy Regional SKU | 12V/24V DC Barrel Coax (Built-In App Voltage Monitor 12.0V–12.5V + Supercapacitor) → 12V/24V DC Coax Hardwire Included (App-Programmable 12.0V–12.5V Cutoff + Supercapacitor) | [Audit](https://cnvsglobal.com/model/blackvue-dr970x-2ch-plus-cloud-lte-parking-review/) |
 | **BlackboxMyCar PowerCell 8/Cellink NEO 8+ (96Wh LiFePO4 Dashcam Battery)** | `Cellink NEO 8+` | `UNLOCKED` 100% Isolated ACC Charging — Mandatory 12V/ICCU Shield for EVs & Hybrids | 12V–17V Vehicle Input (5A–7A Cigar/9A–13.5A ACC Fuse) -> 96Wh 12.8V LiFePO4 → 12V–17V Vehicle Input (ACC-Switched ONLY · 0.00A Parked Vehicle Draw) -> 96Wh LiFePO4 | [Audit](https://cnvsglobal.com/model/powercell-8-cellink-neo-8-plus-lifepo4-ev-dashcam-battery/) |
 
-## Cross-Generational Spare Parts, Smart-Lock Cylinder & Dashcam Kit Matrix (35 Verified Packs)
+## Cross-Generational Spare Parts, Smart-Lock Cylinder & Dashcam Kit Matrix (49 Verified Packs)
 
 Interactive model-to-part filter: **[Cross-Gen Parts & Consumables Compatibility Checker (`cnvsglobal.com/parts-compatibility/`)](https://cnvsglobal.com/parts-compatibility/)**
 
@@ -200,8 +205,8 @@ Interactive model-to-part filter: **[Cross-Gen Parts & Consumables Compatibility
 | **Segway Navimow Stainless Replacement Blade & Matched Balance Screw Kit** | `Segway Navimow` | `Navimow i-Series/H-Series (12-Pack) vs X3-Series (6-Blade Disc)` | $22 | 2 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
 | **Narwal Flow Official FlowWash™ Rolling Track Mop & Maintenance Kit** | `Narwal` | `Flow Series Track Mop Belt/Advanced Kit for Flow` | $49 | 1 Model | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
 | **Bambu Lab H2D 350×320mm Large-Format Textured PEI Build Plate & Hardened Nozzle Spec** | `Bambu Lab` | `H2D 350×320 mm Magnetic PEI Sheet (Auto-QR Dual-Nozzle Bed)` | $59 | 1 Model | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
-| **Mammotion OEM Titanium Endurance Blade Pack (LUBA 2 & LUBA mini 2 Main/5.5cm Edge Disc)** | `Mammotion` | `Mammotion Endurance Titanium Blade Kit (24/36 Blades + Washers & M4 Screws)` | $29 | 3 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
-| **EcoFlow MC4-to-XT60i Intelligent Solar Charging Cable (12AWG · Full 15A Unlock)** | `EcoFlow` | `EcoFlow 3-Pin XT60i Sense Solar Cable (2.5m/3.5m 12AWG Copper)` | $29 | 3 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Mammotion OEM Titanium Endurance Blade Pack (LUBA 2 & LUBA mini 2 Main/5.5cm Edge Disc)** | `Mammotion` | `Mammotion Endurance Titanium Blade Kit (24/36 Blades + Washers & M4 Screws)` | $29 | 4 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **EcoFlow MC4-to-XT60i Intelligent Solar Charging Cable (12AWG · Full 15A Unlock)** | `EcoFlow` | `EcoFlow 3-Pin XT60i Sense Solar Cable (2.5m/3.5m 12AWG Copper)` | $29 | 5 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
 | **Insta360 X5 Official User-Replaceable Optical Lens Kit (DIY Glass Module + Toolset)** | `Insta360` | `Insta360 X5 Replacement Lens Kit (Optical Glass + Twist Grip, Blower & Gloves)` | $45 | 1 Model | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
 | **DJI Mavic 4 Pro Low-Noise Propellers & Triple-Camera ND8/16/32/64 Filter System** | `DJI` | `Mavic 4 Pro Prop Pairs (~$22) & ND Set (CP.MA.00000931.01)` | $49 | 1 Model | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
 | **Reolink Solar Panel 2 (6W USB-C) & 256GB High-Endurance Surveillance microSD Bundle** | `Reolink/Samsung PRO Endurance` | `Reolink 6W USB-C Panel + Samsung PRO Endurance/SanDisk MAX Endurance 256GB` | $54 | 6 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
@@ -212,7 +217,21 @@ Interactive model-to-part filter: **[Cross-Gen Parts & Consumables Compatibility
 | **96Wh Automotive LiFePO4 Dashcam Parking Battery Pack (PowerCell 8/Cellink NEO 8+ · Zero EV 12V Drain)** | `BlackboxMyCar/Cellink` | `12.8V 7,500mAh/96Wh LiFePO4 (ACC-Only Fast Charge · 20–30h 2CH 4K Sentry)` | $329 | 8 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
 | **USB-C 12.4V Low-Voltage Cutoff Hardwire Kit (HK4/VP05) + All-4-Size Blade Fuse Tap Kit (Micro2 · LP-Mini · Mini · ATO)** | `VIOFO/Vantrue` | `HK4/VP05 3-Wire USB-C Regulator + Micro2 (9.1mm)/LP-Mini/Mini (10.9mm)/ATO (19.1mm) Add-A-Circuit Set` | $29 | 8 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
 | **Model-Matched Circular Polarizing Lens (CPL) Anti-Glare Windshield Filter (Cuts Dashboard Reflection)** | `VIOFO/Vantrue/70mai` | `VIOFO CPL-500 (A329)/CPL-300 (A229 Pro Included)/Vantrue 40mm CPL (N4 Pro & N5)` | $22 | 5 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Western Digital WD Red Plus 8TB/12TB 3.5" 100% CMR NAS Hard Drive (NASware 3.0 · RAID5 & ZFS Safe)** | `Western Digital` | `WD80EFPX (8TB CMR 5640RPM 256MB)/WD120EFBX (12TB CMR) — Strictly Zero SMR!` | $179 | 9 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **WD Red SN700 1TB/2TB High-Endurance NAS NVMe M.2 2280 SSD (2,000–2,500 TBW · Docker & ZFS L2ARC Safe)** | `Western Digital/Lexar` | `WDS100T1R0C (1TB · 2,000 TBW)/WDS200T1R0C (2TB · 2,500 TBW)/Lexar NM790 PCIe 4.0` | $119 | 8 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **CyberPower PFC Sinewave 1500VA/1000W USB-HID UPS (Linux NUT Auto-Shutdown for NAS RAID Protection)** | `CyberPower/APC` | `CP1500PFCLCD (120V US/JP)/CP1350EPFCLCD & APC BX1600MI (230V EU Schuko/UK) · USB-HID NUT 0764` | $219 | 9 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **100"–120" Anti-Speckle Long-Throw Fresnel ALR/1.0 Matte White 4K Screen (Tames RGB Triple-Laser Speckle)** | `WUPRO Cinema/NothingProjector` | `Long-Throw Fresnel Optical ALR (0.8–1.1 Gain · 85% Ambient Reject) or Reference 1.0-Gain ISF Matte White` | $449 | 10 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **8kg-Rated Aluminum Floor/Sofa Stand (1/4"-20) + 10m 48Gbps Fiber-Optic HDMI 2.1 eARC Cable Bundle** | `XGIMI/Valerion/RUIPRO` | `Heavy-Base 1/4"-20 Gimbal Floor Mount + Directional Active Optical 48Gbps 4K120 Dolby Vision HDMI 2.1` | $129 | 10 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **IATA <98Wh Airline Carry-On Spare Sea Scooter/ROV Battery Pack (UN38.3 Certified · Doubles Island Dive Runtime)** | `LEFEET/Sublue/Chasing` | `LEFEET S1 Pro 97.68Wh/LEFEET P1 100Wh PD3.1/Sublue MixPro 98Wh Flight Pack/Chasing M2 97.68Wh` | $169 | 5 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Electric SUP Fin-Box Adapter Kit (9" US Fin Box Screw-Track vs. EU Decathlon Itiwit Slide-In & Flip-Lock)** | `Boost Fin/Asiwo Sports` | `US Fin Box T-Nut Plate + 34mm Slide-In Pin Adapter (Itiwit/Aqua Marina) + Quick-Clip Flip-Lock Adapter` | $39 | 5 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Dual-Jet/Scuba Tank Mount + 100% Food-Grade Silicone O-Ring Grease & Coiled Safety Leash Kit** | `LEFEET/Sublue/Trident` | `2-in-1 Dual Handlebar/Scuba Tank Bracket + Pure Silicone O-Ring Grease (0% Petroleum) + Stainless Coiled Leash` | $34 | 9 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Shelly Pro 3EM-120A DIN-Rail Smart Meter (Monophasé & Triphasé · <3s Local LAN 0W Zero-Export for Enedis CACSI)** | `Shelly/Zendure France` | `Shelly Pro 3EM-120A (3× 120A Split-Core CT Clamps + RJ45 Ethernet + Wi-Fi + MQTT)` | $119 | 10 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Zendure AB2000S/AB2000X Self-Heating LiFePO4 Expansion Battery (1.92 kWh · IP65 · -20°C Winter Guard)** | `Zendure` | `Zendure AB2000S/AB2000X (1,920 Wh 48V LiFePO4 · Aerosol Fire Suppression · 6,000 Cycles)` | $649 | 6 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **Pre-Wired NF C 15-100 Solar AC Protection Box (Coffret AC Monophasé · 20A Breaker + 30mA Type F High-Immunity RCD + Surge Arrester)** | `NF C 15-100/Legrand/Schneider` | `Coffret AC 1–3 kW Monophasé (Disjoncteur 20A + Différentiel 30mA Type F/A + Parafoudre Type 2)` | $149 | 9 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **AESUB Blue Sublimating 3D Scanning Spray (400 ml · 0% TiO2 · 1–2h Scan Window · Auto-Vanishes in 4h!)** | `AESUB/EINSTAR` | `AESUB Blue 400 ml (Pigment-Free & Titanium-Dioxide-Free · 8–15 µm Matte Coat · Zero Cleanup)` | $40 | 11 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **EINSTAR Electronic 360° 3D Scanning Turntable (Variable Speed · Pre-Dotted Matte Surface for Small Parts)** | `EINSTAR` | `SHINING 3D/EINSTAR Motorized Variable-Speed 3D Scanning Turntable (L/R Direction + Marker Grid)` | $159 | 11 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
+| **3D Scanning Magnetic Multi-Face Marker Kit + 6mm High-Reflective Reference Dots (Zero Adhesive Residue!)** | `EINSTAR` | `EINSTAR 3D Scanning Marker Kit (Reusable Magnetic 3D Marker Spheres + 6mm High-Reflective Targets)` | $199 | 11 Models | [Check Fit](https://cnvsglobal.com/parts-compatibility/) |
 
 ## License
 
-MIT License. Last synced: `2026-12-22`.
+MIT License. Last synced: `2026-12-25`.
